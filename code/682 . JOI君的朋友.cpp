@@ -7,7 +7,7 @@ struct DSU{
     int n, cnt;
     vector<int> fa, sz;
 
-    DSU(int _n): n(_n), fa(n+1), sz(n+1, 1){
+    DSU(int _n): n(_n), cnt(n), fa(n+1), sz(n+1, 1){
         iota(fa.begin(), fa.end(), 0);
         sz[0] = 0;
     }
